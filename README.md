@@ -101,6 +101,23 @@ The workflow is modularized under the `src/` directory, following the project's 
   - Outlet | Item Category | Week
 - **Best Practices:** PEP-8 compliant, modularized code, externalized configuration, and reusable functions/classes rather than notebook-only logic.
 
+## Model Performance & Exploratory Insights
+
+The `GradientBoostingRegressor` forecasting framework explains 92.6% of weekly demand variance (R² = 0.926, Adjusted R² = 0.922) with a Total Mean Absolute Percentage Error (MAPE) of 12.72% across aggregate volume (and a 24.39% average key-level MAPE, MAE of 84.71 units, and RMSLE of 1.81). Exploratory sales analysis revealed clear monthly, weekly, and product-level demand patterns that can support better inventory planning. Monthly sales increased from 35,348 units in Month 1 to a peak of 83,595 units in Month 5, before falling to 28,373 units in Month 10. Within each month, demand was highest in Week 4 (143,012 units) and Week 1 (139,840 units), suggesting stronger purchasing activity around payday periods. Sales also increased towards the weekend, with Saturday (98,054 units) and Sunday (90,398 units) recording the highest volumes. Grocery consistently led daily sales across all departments, reaching 62,785 units on Saturdays, followed by Beverages and Chilled goods.
+
+Store and product-level analysis showed that Store D (28.2%), Store A (27.3%), and Store C (23.0%) accounted for nearly 80% of total sales, while Store E contributed only 6.2%. The highest-selling products included Ambient Instant Noodles (95,536 units), Ambient Liquid Milk (77,618 units), and Rice (48,830 units).
+
+## Evaluation Metrics
+
+| Metric | Value |
+| :--- | :---: |
+| Root Mean Squared Logarithmic Error (RMSLE) | 1.806 |
+| Mean Absolute Error (MAE) | 84.705 |
+| R-squared (R²) Score | 0.926 |
+| Adjusted R-squared | 0.922 |
+| Total Mean Absolute Percentage Error (MAPE) | 12.719 |
+| Average Mean Absolute Percentage Error (MAPE) | 24.393 |
+
 ## Key Outcomes
 
 - Delivers next-week sales forecasts for the top 5 fast-moving categories per department and outlet.
