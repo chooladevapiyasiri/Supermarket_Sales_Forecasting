@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This project builds a machine learning pipeline to forecast next-week sales for the top 5 fast-moving item categories across three departments — **Grocery, Beverages, and Chilled** — in five supermarket outlets (**A, B, C, D, E**). The workflow moves from descriptive analysis and hypothesis testing on historical transactions, through a modular feature engineering and modelling pipeline, to forecast accuracy assessed at outlet, department, and category level using **MAPE**. The goal is to support inventory optimization, replenishment planning, and supply chain efficiency.
+This project builds a machine learning pipeline to forecast next-week sales for the top 5 fast-moving item categories across three departments: **Grocery, Beverages, and Chilled**, in five supermarket outlets (**A, B, C, D, E**). The workflow moves from descriptive analysis and hypothesis testing on historical transactions, through a modular feature engineering and modelling pipeline, to forecast accuracy assessed at outlet, department, and category level using **MAPE**. The goal is to support inventory optimization, replenishment planning, and supply chain efficiency.
 
 ## Project Objectives
 
